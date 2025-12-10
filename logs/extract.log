@@ -1,0 +1,3 @@
+[INFO] 2025-12-10T10:30:43.089449 - Starting weather data extraction
+[INFO] 2025-12-10T10:30:43.760446 - Saved raw weather data to C:\Users\IT STORE\Desktop\weather_automation_pipeline\data\raw\weather_raw_2025-12-10T10-30-43Z.json
+[INFO] 2025-12-10T10:30:43.760875 - Finished weather data extraction

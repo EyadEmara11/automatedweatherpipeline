@@ -1,0 +1,5 @@
+[INFO] 2025-12-10T10:40:33.423060 - Starting load step
+[INFO] 2025-12-10T10:40:33.424146 - Using latest clean file: C:\Users\IT STORE\Desktop\weather_automation_pipeline\data\clean\weather_clean_hourly_2025-12-10T10-38-07Z.csv
+[INFO] 2025-12-10T10:40:33.791425 - Table 'weather_hourly' does not exist yet. All rows will be inserted.
+[INFO] 2025-12-10T10:40:33.800373 - Inserted 168 new rows into 'weather_hourly' table.
+[INFO] 2025-12-10T10:40:33.800599 - Finished load step

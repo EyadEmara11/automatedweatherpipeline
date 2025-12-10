@@ -1,0 +1,7 @@
+[INFO] 2025-12-10T10:51:14.481615 - Starting data quality checks.
+[INFO] 2025-12-10T10:51:14.660540 - Non-empty dataset check passed.
+[INFO] 2025-12-10T10:51:14.666192 - Required column check passed.
+[INFO] 2025-12-10T10:51:14.675724 - Null value check passed.
+[INFO] 2025-12-10T10:51:14.685788 - Duplicate check passed.
+[INFO] 2025-12-10T10:51:14.699169 - Range checks passed.
+[INFO] 2025-12-10T10:51:14.704765 - All data quality checks passed successfully.

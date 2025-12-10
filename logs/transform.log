@@ -1,0 +1,4 @@
+[INFO] 2025-12-10T10:38:07.458333 - Starting transform step
+[INFO] 2025-12-10T10:38:07.459063 - Using latest raw file: C:\Users\IT STORE\Desktop\weather_automation_pipeline\data\raw\weather_raw_2025-12-10T10-30-43Z.json
+[INFO] 2025-12-10T10:38:07.654420 - Saved clean hourly data to C:\Users\IT STORE\Desktop\weather_automation_pipeline\data\clean\weather_clean_hourly_2025-12-10T10-38-07Z.csv
+[INFO] 2025-12-10T10:38:07.654800 - Finished transform step
